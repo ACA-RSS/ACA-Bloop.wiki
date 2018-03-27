@@ -1,1 +1,10 @@
-I will write more later
+### Project Proposal   
+
+## Game Overview   
+
+***   
+
+
+## Game details   
+
+***   
