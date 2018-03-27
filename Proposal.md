@@ -26,7 +26,7 @@ Points are awarded based on success in combat, star collection, and completing l
 The game contains five total levels with a boss fight at the end of the fifth level. Each level contains a new maze which increases in difficulty with each increase in level. New wildlife and terrain obstacles are introduced on some levels, and the number and difficulty of animals increases with each level. 
 
 ### Technical Aspects  
-The game runs on a Windows 10 platform, utilizes a GUI interface run by C#, and works on a 1440x900 display. 
+The game runs on a Windows 10 platform, utilizes a GUI interface run by C#, and works on a 1440x900 display. The game starts up with a title screen containing 'New Game' and 'Load Current Game' options, an About button which supplies a game description and developer information, and a Help screen with game play instructions. 
 
 ## Sketch   
 
