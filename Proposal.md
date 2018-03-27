@@ -29,7 +29,7 @@ The game contains five total levels with a boss fight at the end of the fifth le
 The game runs on a Windows 10 platform, utilizes a GUI interface run by C#, and works on a 1440x900 display. The game starts up with a title screen containing 'New Game' and 'Load Current Game' options, an About button which supplies a game description and developer information, and a Help screen with game play instructions. 
 
 ## Sketch   
-![](http://i68.tinypic.com/25s0dqd.jpg)
+![](http://i67.tinypic.com/2a9dwz6.jpg)
 ## Features   
 
 ### C-Level   
