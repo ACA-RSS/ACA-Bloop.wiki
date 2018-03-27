@@ -15,7 +15,7 @@ With this goal set, you face the entrance to the forest with only a large stick,
 
 ### Game Play   
 
-The user starts a new game by pressing the 'New Game' button on the Title Screen, choosing their difficulty level, and then selecting their character. Each level takes place in a forest and contains a maze, malicious wildlife, and thee stars which must be collected to advance to the next level. You can move up, down, left, or right to the edge of the screen to load the next screen or reach the end of the maze in that direction. The goal for each level is to defeat as many animals as possible, find and collect all three stars, and then return to the beginning of the level without losing all health. 
+The user starts a new game by pressing the 'New Game' button on the Title Screen, choosing their difficulty level, and then selecting their character. Each level takes place in a forest and contains a maze, malicious wildlife, and thee stars which must be collected to advance to the next level. You can move up, down, left, or right to the edge of the screen to load the next screen or reach the end of the maze in that direction. The goal for each level is to defeat as many animals as possible, find and collect all three stars, and then return to the beginning of the level without losing all health. Throughout the game, there are possibilities to restore health and upgrade your stick. 
 
 ### Point System 
 
