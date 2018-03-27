@@ -1,4 +1,4 @@
-### Caroline's Journal (Yet Unnamed Forest Game)
+### Caroline's Journal (Twisted Treeline)
 
 | Date | Tasks Accomplished | Time spent in hours |   
 |------|--------------------|---------------------|  
