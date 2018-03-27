@@ -47,10 +47,5 @@ The game runs on a Windows 10 platform, utilizes a GUI interface run by C#, and 
 * Multiple Levels
 
 ### A-Level   
-* Something lit my dudes
-* Character selection?
-* Cross platform?
-* Level Designer
-
-### Bonus   
-* Litness continues   
+* Character selection
+* Level Designer  
