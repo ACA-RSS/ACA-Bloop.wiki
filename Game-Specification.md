@@ -1,4 +1,4 @@
-# Project Proposal   
+# Game Specification  
 
 ## Game Overview   
 
