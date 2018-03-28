@@ -15,7 +15,7 @@ Entities
 1.Stars
 2.Food for health
 
-## Alpha
+## Alpha (Due 4/10)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
@@ -23,7 +23,7 @@ Entities
 | 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Created stubs of all required wiki pages. | 2 |    
 
 
-## Beta
+## Beta (Due 4/16)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
@@ -31,7 +31,7 @@ Entities
 | 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Created stubs of all required wiki pages. | 2 |    
 
 
-## Release Candidate
+## Release Candidate (Due 4/32)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
