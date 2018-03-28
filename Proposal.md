@@ -32,20 +32,21 @@ The game runs on a Windows 10 platform, utilizes a GUI interface run by C#, and 
 ![](http://i67.tinypic.com/2a9dwz6.jpg)
 ## Features   
 
-### C-Level   
-* Title Screen   
-* About Screen   
-* High Score Screen   
-* Difficulty Levels   
-* Sound Effects   
-* Cheat Mode   
-* Help Screen   
-* Game Save/Load   
-
-### B-Level   
-* Real Time Play   
-* Multiple Levels
-
-### A-Level   
+### C-Level
+* Title Screen
+* About Screen
+* High Score Screen
+* Difficulty Levels
+* Sound Effects
+* Cheat Mode
+* Help Screen
+* Game Save/Load
+* Turn-by-turn Play
+### B-Level
+* Live Action Play
+### A-Level
+* Multi-screen Mazes
+### Bonus
 * Character selection
-* Level Designer  
+* Level Designer
+* Multiple Levels (edited)
