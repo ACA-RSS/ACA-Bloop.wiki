@@ -1,26 +1,32 @@
-
 ## Alpha (Due 4/10)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| 3/20 | First team meeting. Set up new organization on Github and started on Wiki. Chose game theme of multilevel forest adventure. | 1 |   
-| 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Created stubs of all required wiki pages. | 2 |    
+| Title Screen | Required | Unassigned | Not Started |       
+| Sound Effects | Required | Unassigned | Not Started |  
+| Turn by Turn Play | Required | Unassigned | Not Started |          
+| Live Action Play | Optional | Unassigned | Not Started |     
+| About Screen | Required | Unassigned | Not Started |        
+| Help Screen | Required | Unassigned | Not Started |      
+| High Score Screen | Required | Unassigned | Not Started |     
+| Save/Load | Required | Unassigned | Not Started |       
 
 
 ## Beta (Due 4/16)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| 3/20 | First team meeting. Set up new organization on Github and started on Wiki. Chose game theme of multilevel forest adventure. | 1 |   
-| 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Created stubs of all required wiki pages. | 2 |    
+| Multiple Levels | Optional | Unassigned | Not Started |      
+| Difficulty Levels | Required | Unassigned | Not Started |  
+| Cheat Mode | Required | Unassigned | Not Started |     
+| Character Selection | Optional | Unassigned | Not Started |  
+| Multi-Screen Mazes | Optional | Unassigned | Not Started |      
+| Level Designer | Optional | Unassigned | Not Started |             
 
 
 ## Release Candidate (Due 4/32)
 
 | Feature | Type | Assigned | Status |   
-|------|--------------------|---------------------|-----------|  
-| 3/20 | First team meeting. Set up new organization on Github and started on Wiki. Chose game theme of multilevel forest adventure. | 1 |   
-| 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Created stubs of all required wiki pages. | 2 |    
-
+|------|--------------------|---------------------|-----------|       
 
 
