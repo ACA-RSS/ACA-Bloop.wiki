@@ -2,7 +2,7 @@
 <a href="http://tinypic.com?ref=22gx0g" target="_blank"><img src="http://i64.tinypic.com/22gx0g.png" border="0"></a>
 
 ## GameController
-Holds an instance of World and manipulates the world when prompted by the View. Saves, loads, and updates the rest of the Model.
+Holds an instance of World and manipulates the world when prompted by the View. Saves, loads, and updates the rest of the Model.    
 Variables:   
 * Username: string used to identify the saved file
 * Level: an instance of World which is to be controlled
@@ -15,7 +15,7 @@ Methods:
 * Update: Updates the Model based on user input or time progressing
 
 ## World
-Contains a two dimensional array of Squares and a list of WorldObjects to be manipulated by the GameController
+Contains a two dimensional array of Squares and a list of WorldObjects to be manipulated by the GameController    
 Variables:
 * WorldObj: List of WorldObjects
 * Size: the number of columns and rows in the World
@@ -26,13 +26,13 @@ Methods:
 *   
 
 ## WorldObject   
-Abstract base class for all objects in the World.  
+Abstract base class for all objects in the World.     
 Variables:   
 * Image: String of the filename for the image that will represent that object in the View
 * Spot: Current Location on the grid of the game
 
 ## Animate
-Abstract base class for all moving objects in the World which inherits from the WorldObject class.   
+Abstract base class for all moving objects in the World which inherits from the WorldObject class.     
 
 Variables:    
 * Damage: The integer amount of Hit points the Animal or Character removes in a single attack
@@ -63,7 +63,7 @@ Methods:
 
 
 ## Animals
-Abstract base class for all enemies which inherits from the Animate class.
+Abstract base class for all enemies which inherits from the Animate class.     
 Variables:   
 * AttackSpeed: The amount of time increments required between attacks
 * AttackTime: The current number of increments between attacks; resets after an attack or if the character is not in range
