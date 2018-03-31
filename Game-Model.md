@@ -53,6 +53,7 @@ The weapon object to be wielded by the character
 * Damage: The integer amount of Hit points the stick removes in a single attack
 
 ## Character
+Representation of the user and controlled by user input
 
 Variable:   
 * Stick: Stick the player is currently weilding
@@ -63,7 +64,8 @@ Methods:
 
 
 ## Animals
-Abstract base class for all enemies which inherits from the Animate class.     
+Abstract base class for all enemies which inherits from the Animate class.   
+  
 Variables:   
 * AttackSpeed: The amount of time increments required between attacks
 * AttackTime: The current number of increments between attacks; resets after an attack or if the character is not in range
@@ -74,7 +76,8 @@ A member of the Animals class
 
 
 ## Wolf
-A member of the Animals class
+A member of the Animals class     
+
 Variable: 
 * EyeContact: Tells if the wolf has spotted the character and should start pursuing
 
