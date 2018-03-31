@@ -22,13 +22,14 @@ Variables:
 * Difficulty: Integer representing how hard the level is; to be multiplied by certain factors of the enemies and their point values
 * Squares: 2D array of the enumerated type 'SquareState' which tells the type of each square in the World Grid
 
+Methods:
+*   
+
 ## WorldObject   
 Abstract base class for all objects in the World.  
 Variables:   
 * Image: String of the filename for the image that will represent that object in the View
 * Spot: Current Location on the grid of the game
-
-Methods:
 
 ## Animate
 Abstract base class for all moving objects in the World which inherits from the WorldObject class.   
