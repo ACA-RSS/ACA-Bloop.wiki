@@ -10,9 +10,10 @@ Holds an instance of World and manipulates the world when prompted by the View. 
 ## World
 
 
-## WorldObject
-Abstract base class for all objects in the World.
-* 
+## WorldObject   
+Abstract base class for all objects in the World.   
+* Image: String of the filename for the image that will represent that object in the View
+* Spot: Current Location on the grid of the game
 
 ## Animate
 Abstract base class for all moving objects in the World which inherits from the WorldObject class.
@@ -22,7 +23,8 @@ Abstract base class for all moving objects in the World which inherits from the 
 
 
 ## Stick
-
+The weapon object to be wielded by the character
+* Damage: The integer amount of Hit points the stick removes in a single attack
 
 ## Character
 
@@ -47,6 +49,7 @@ A member of the Animals class
 
 ## Stump
 A member of the terrain class. Holds objects such as a new stick to be obtained when the Stump is destroyed
-* 
+* Object: The WorldObject, usually a Stick, to be released when the Stump runs out of Hit points
+* HitPoints: The amount of damage the stump must take to be destroyed and release its Object
 ## Wall
 A member of the terrain class.
