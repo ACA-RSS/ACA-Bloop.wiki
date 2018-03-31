@@ -10,8 +10,19 @@ Variables:
 * Points: Keeps the number of points the player has earned throughout the game
 
 Methods:
+* Load: Loads an in-progress game from a file
+* Save: Saves the current state of the game to a file
+* Update: Updates the Model based on user input or time progressing
 
 ## World
+Contains a two dimensional array of Squares and a list of WorldObjects to be manipulated by the GameController
+Variables:
+* WorldObj: List of WorldObjects
+* Size: the number of columns and rows in the World
+* Difficulty: Integer representing how hard the level is; to be multiplied by certain factors of the enemies and their point values
+* Squares: 2D array of the enumerated type 'SquareState' which tells the type of each square in the World Grid
+
+Methods:
 
 
 ## WorldObject   
@@ -50,7 +61,7 @@ Variable:
 
 Methods:   
 * Attack(): Called whenever the uses presses the attack button; inflicts the current sticks damage on whatever the character is facing
-* Move(): 
+* Move(): Moves in the direction determined by the user based on character speed
 
 
 ## Animals
@@ -61,21 +72,27 @@ Variables:
 
 ## Bear
 A member of the Animals class   
+* Move(): Returns current Location, as bears do not move
 
 
 ## Wolf
 A member of the Animals class
-* 
+Variable: 
+* EyeContact: Tells if the wolf has spotted the character and should start pursuing
+
+Methods:
+* Move(): Determines the direction of the Character and moves toward him if he has spotted the Character
 
 
 ## Squirrel
 A member of the Animals class
-* 
+* Move(): Determines the direction of the Character and moves toward him
 
 
 ## Stump
 A member of the terrain class. Holds objects such as a new Stick to be obtained when the Stump is destroyed
 * Object: The WorldObject, usually a Stick, to be released when the Stump runs out of Hit points
 * HitPoints: The amount of damage the stump must take to be destroyed and release its Object
+
 ## Wall
 A member of the terrain class.
