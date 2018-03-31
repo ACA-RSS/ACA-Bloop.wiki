@@ -3,4 +3,6 @@
 | Date | Tasks Accomplished | Time spent in hours |   
 |------|--------------------|---------------------|  
 | 3/20 | First team meeting. Set up new organization on Github and started on Wiki. Chose game theme of multilevel forest adventure. | 1 |   
-| 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Brainstormed new . | 2 |    
+| 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Brainstormed new fight mechanics, and came up with the game title. | 1 |    
+| 3/28 | Discussed the entire design phase, and laid out a basic plan for our object model and other basics  | 1 |    
+| 3/29 | Nailed down all the basics for our design phase and assigned each person their own specific part of the design (I am on Serialization)  | 1 |    
