@@ -6,3 +6,5 @@
 | 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Brainstormed new fight mechanics, and came up with the game title. | 1 |    
 | 3/28 | Discussed the entire design phase, and laid out a basic plan for our object model and other basics  | 1 |    
 | 3/29 | Nailed down all the basics for our design phase and assigned each person their own specific part of the design (I am on Serialization)  | 1 |    
+| 3/31 |Worked through some design related problems with Caroline, and began researching for serialization  | 1.5 |
+| 4/1 |Designed a base Save/Load for the objects, and made sure each object had some sort of save and load method implemented. Worked on overall saving schematic and design, as well as unit tests  | 2 |
