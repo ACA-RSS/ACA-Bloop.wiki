@@ -19,11 +19,11 @@ Contains a two dimensional array of Squares and a list of WorldObjects to be man
 Variables:
 * WorldObj: List of WorldObjects
 * Size: the number of columns and rows in the World
-* Difficulty: Integer representing how hard the level is; to be multiplied by certain factors of the enemies and their point values
+* Difficulty: Integer representing how hard the level is; to be multiplied by certain factors of the enemies and their point values (0 for Cheat Mode, 1 for Easy, 2 for Medium, and 3 for Hard)
 * Squares: 2D array of the enumerated type 'SquareState' which tells the type of each square in the World Grid
 
 Methods:
-*   
+* Configure():Instantiates the World and all WorldObjects based on the difficulty chosen
 
 ## WorldObject   
 Abstract base class for all objects in the World.     
