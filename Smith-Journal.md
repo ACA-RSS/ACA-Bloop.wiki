@@ -6,5 +6,5 @@
 | 3/27 | Worked on project proposal and nailed down game play details, point system, and screen layout. Created stubs of all required wiki pages. | 2 |       
 | 3/28 | Met as a team and planned classes and methods for Model | 0.5 |   
 | 3/29 | Met; officially planned Game Model Specifications; delegated Game Design tasks. I edited the game design model and Road Map | 2 |        
-
+| 3/31 | Created UML diagram, wrote unit tests, wrote our class description for Game Model document. | 2 |        
 
