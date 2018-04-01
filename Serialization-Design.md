@@ -14,8 +14,8 @@ for stats for world objects, the general form is
   "Type, HP, Dead, X, Y"
 
 ## Key
-**Type** is the keyword denoting the specific type of object
-**HP** is value for the object's current HP
-**X** and **Y** are the values for the object's position
+### **Type** is the keyword denoting the specific type of object
+###**HP** is value for the object's current HP
+###**X** and **Y** are the values for the object's position
 
 each separate data entry is placed on its own line in the file
