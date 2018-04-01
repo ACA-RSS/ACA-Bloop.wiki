@@ -10,9 +10,9 @@ Variables:
 * Points: Keeps the number of points the player has earned throughout the game
 
 Methods:
-* Load: Loads an in-progress game from a file
-* Save: Saves the current state of the game to a file
-* Update: Updates the Model based on user input or time progressing
+* Load(): Loads an in-progress game from a file
+* Save(): Saves the current state of the game to a file
+* Update(): Updates the Model based on user input or time progressing
 
 ## World
 Contains a two dimensional array of Squares and a list of WorldObjects to be manipulated by the GameController    
