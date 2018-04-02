@@ -48,6 +48,10 @@ For cheat mode, the enemies' attacks will be turned off. They will still maintai
 
 The game contains five total levels with a boss fight at the end of the fifth level. Each level contains a new maze which increases in difficulty with each increase in level. New wildlife and terrain obstacles are introduced on some levels, and the number and difficulty of animals increases with each level. 
 
+### Computer AI
+
+using Amazon.ArtifialIntelligence
+
 ### 
 
 ### Technical Aspects  
