@@ -21,11 +21,12 @@ The game (named Twisted Treeline) is made for a more social/casual style of play
 
 ### Story
 
--You are a twelve year old child who is completely sure that aliens exist. You believe that you can communicate with them if you only find the right tools, and you're pretty convinced that the odd glowing objects you've been finding in the forest behind your house might do the trick. You've tried to convince all your friends about the extraterrestrial visitors, but no one has believed you.
+You are a twelve year old child who is completely sure that aliens exist. You believe that you can communicate with them if you only find the right tools, and you're pretty convinced that the odd glowing objects you've been finding in the forest behind your house might do the trick. You've tried to convince all your friends about the extraterrestrial visitors, but no one has believed you.
 
 There seems to be only one way to prove that you are right: Collect all the glowing, star-like objects and talk to the aliens.
 
--With this goal set, you face the entrance to the forest with only a large stick, determination, and hopefully your wits about you. But the woods might just hold a bit more adventure than you were hoping for. 
+With this goal set, you face the entrance to the forest with only a large stick, determination, and hopefully your wits about you. But the woods might just hold a bit more adventure than you were hoping for. 
+
 ### Game Play   
 
 ### Game Controls
@@ -34,11 +35,11 @@ The game will utilize the WASD keys for movement. They will move the character u
 
 ### Point System 
 
-Points are awarded based on success in combat, star collection, and completing levels. Points for defeating wildlife vary by animal, with bears being worth 15 points, wolves 10, and squirrels 5. Each star found is worth 100 points, and each level fully completed is 500. 
+Points are awarded based on success in combat, star collection, and completing levels, and vary by the difficulty level chosen. For the easy level, points given for defeating wildlife are a baseline value and vary by animal, with bears being worth 15 points, wolves 10, and squirrels 5. Each star found is worth 100 points, and each level fully completed is 500. For other difficulty levels, these values are multiplied by increments of one half; for the 'medium' level, each of these is worth 1.5 times more, and the 'hard' settings is worth twice the baseline. Cheat mode removes all points earned for defeating wildlife and halves the points for collecting stars and finishing levels.
 
 ### Difficulty levels
 
-There will be 3 difficulty levels, easy, medium, and hard. Harder levels will give the enemy creatures better stats to make them harder to kill, but will also make them worth more points.
+There will be 4 difficulty levels: cheat mode, easy, medium, and hard. Harder levels will give the enemy creatures better stats to make them harder to kill, but will also make them worth more points.
 
 ### Cheat Mode
 
@@ -46,7 +47,7 @@ For cheat mode, the enemies' attacks will be turned off. They will still maintai
   
 ### Levels   
 
-The game contains five total levels with a boss fight at the end of the fifth level. Each level contains a new maze which increases in difficulty with each increase in level. New wildlife and terrain obstacles are introduced on some levels, and the number and difficulty of animals increases with each level. 
+The game contains five total levels with a boss fight at the end of the fifth level in the form of a large pack of bears. Each level contains a new maze which increases in difficulty with each increase in level, with more animals in the way of the stars, more dead ends, and more complex mazes. New wildlife and terrain obstacles are introduced on some levels, and the number and difficulty of animals increases with each level. Wolves, which track the player, are introduced on Level 2. Stumps containing new objects and squirrels are introduced on Level 3. The objective of each level is to collect all three stars and return to your starting point.
 
 ### Computer AI
 
