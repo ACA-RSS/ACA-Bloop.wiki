@@ -13,9 +13,9 @@ The general save form for world objects is
   "Type, HP, Dead, X, Y"
 
 ## Key
-### **Type** is the keyword denoting the specific type of object
-### **HP** is value for the object's current HP
-### **X** and **Y** are the values for the object's position
+### Type is the keyword denoting the specific type of object
+### HP is value for the object's current HP
+### X and Y are the values for the object's position
 
 Each separate data entry is placed on its own line in the file, so that each data entry will be separated by a new line character
 
