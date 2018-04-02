@@ -1,7 +1,7 @@
 # Serialization Design
 
 
-The save file for the game contains:
+## The save file for the game contains:
 1. string to make sure it is the correct file
 2. high scores
 3. the player's stats
@@ -20,4 +20,6 @@ The general save form for world objects is
 Each separate data entry is placed on its own line in the file, so that each data entry will be separated by a new line character
 
 [Unit Tests](https://github.com/ACA-RSS/ACA-Bloop/blob/master/Model/SaveLoadTest.cs)
+
+[Game Controller](https://github.com/ACA-RSS/ACA-Bloop/blob/master/Model/GameController.cs)
 
