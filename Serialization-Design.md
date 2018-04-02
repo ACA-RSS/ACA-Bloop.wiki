@@ -9,8 +9,7 @@ The save file for the game contains:
 
 
 
-
-for stats for world objects, the general form is 
+The general save form for world objects is
   "Type, HP, Dead, X, Y"
 
 ## Key
@@ -18,4 +17,7 @@ for stats for world objects, the general form is
 ### **HP** is value for the object's current HP
 ### **X** and **Y** are the values for the object's position
 
-each separate data entry is placed on its own line in the file
+Each separate data entry is placed on its own line in the file, so that each data entry will be separated by a new line character
+
+[Unit Tests](https://github.com/ACA-RSS/ACA-Bloop/blob/master/Model/SaveLoadTest.cs)
+
