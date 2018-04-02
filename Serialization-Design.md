@@ -1,4 +1,4 @@
-#Serialization Design
+# Serialization Design
 
 
 The save file for the game contains:
