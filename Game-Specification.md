@@ -3,15 +3,23 @@
 ## Game Overview   
 
 ***   
-You are a twelve year old child who is completely sure that aliens exist. You believe that you can communicate with them if you only find the right tools, and you're pretty convinced that the odd glowing objects you've been finding in the forest behind your house might do the trick. You've tried to convince all your friends about the extraterrestrial visitors, but no one has believed you. 
+This game design document describes the details for a windows 2D maze game that combines both action and adventure into a simple maze running design.
 
-There seems to be only one way to prove that you are right: Collect all the glowing, star-like objects and talk to the aliens.
+The game (named Twisted Treeline) is made for a more social/casual style of play. Its simple mechanics and straightforward objectives provide a lot if simple fun.
 
-With this goal set, you face the entrance to the forest with only a large stick, determination, and hopefully your wits about you. But the woods might just hold a bit more adventure than you were hoping for. 
 
 ## Game details   
 
 ***   
+
+### Characters
+
+1. Jackie 
+2. Wolves
+3. Bears
+4. Squirrels
+
+### Story
 
 ### Game Play   
 
