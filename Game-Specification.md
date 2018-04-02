@@ -50,7 +50,7 @@ The game contains five total levels with a boss fight at the end of the fifth le
 
 ### Computer AI
 
-using Amazon.ArtifialIntelligence
+using Amazon.ArtifialIntelligence;
 
 ### 
 
