@@ -4,11 +4,11 @@
 |------|--------------------|---------------------|-----------|  
 | Title Screen | Required | Unassigned | Not Started |   
 | Turn by Turn Play | Required | Unassigned | Not Started |      
-| Sound Effects | Required | Unassigned | Not Started |          
+| Sound Effects | Required | Amy | Not Started |          
 | About Screen | Required | Unassigned | Not Started |        
 | Help Screen | Required | Unassigned | Not Started |      
-| High Score Screen | Required | Unassigned | Not Started |     
-| Save/Load | Required | Unassigned | Not Started |       
+| High Score Screen | Required | Amy | Not Started |     
+| Save/Load | Required | Alex| Not Started |       
 | Live Action Play | Optional | Unassigned | Not Started |     
 
 
