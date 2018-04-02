@@ -58,25 +58,3 @@ using Amazon.ArtifialIntelligence;
 
 The game runs on a Windows 10 platform, utilizes a GUI interface run by C#, and works on a 1440x900 display. The game starts up with a title screen containing 'New Game' and 'Load Current Game' options, an About button which supplies a game description and developer information, and a Help screen with game play instructions. 
 
-## Sketch   
-![](http://i67.tinypic.com/2a9dwz6.jpg)
-## Features   
-
-### C-Level
-* Title Screen
-* About Screen
-* High Score Screen
-* Difficulty Levels
-* Sound Effects
-* Cheat Mode
-* Help Screen
-* Game Save/Load
-* Turn-by-turn Play
-### B-Level
-* Live Action Play
-### A-Level
-* Multi-screen Mazes
-### Bonus
-* Character selection
-* Level Designer
-* Multiple Levels
