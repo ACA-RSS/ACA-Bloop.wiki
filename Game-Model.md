@@ -10,7 +10,7 @@ Variables:
 * Points: Keeps the number of points the player has earned throughout the game
 
 Methods:
-* Load(): Loads an in-progress game from a file
+* Load(): Loads the string from the save file, and processes it to construct a proper levels
 * Save(): Saves the current state of the game to a file
 * Update(): Updates the Model based on user input or time progressing
 
