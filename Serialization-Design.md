@@ -1,6 +1,8 @@
 # Serialization Design
 
 
+***
+
 ## The save file for the game contains:
 1. string to make sure it is the correct file
 2. high scores
@@ -8,11 +10,10 @@
 4. the objects in the world
 
 
-***
-
-
 The general save form for world objects is
   "Type, HP, Dead, X, Y"
+With some exceptions for objects such as Wall, which will be formatted as
+  "Type, X, Y"
 
 ## Key
 
