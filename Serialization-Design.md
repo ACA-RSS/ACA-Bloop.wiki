@@ -12,12 +12,12 @@
 
 The general save form for world objects is
 
-  "Type, HP, Dead, X, Y"
+  * "Type, HP, Dead, X, Y"
 
 
 With some exceptions for objects such as Wall, which will be formatted as
 
-  "Type, X, Y"
+  * "Type, X, Y"
 
 ## Key
 
