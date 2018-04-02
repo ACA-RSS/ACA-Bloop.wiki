@@ -16,8 +16,8 @@ The general save form for world objects is
 
 ## Key
 
- * _Type _ is the keyword denoting the specific type of object
- * _HP _ is value for the object's current HP
+ * _Type_ is the keyword denoting the specific type of object
+ * _HP_ is value for the object's current HP
  * _X_ and _Y_ are the values for the object's position
 
 Each separate data entry is placed on its own line in the file, so that each data entry will be separated by a new line character
