@@ -12,4 +12,4 @@
 |3/31| Worked on High score class design and methods| 1'|
 |4/2| High scores and git issues | 2' 30"|
 
-## Total Hours: 11.5
+## Total Hours: 12
