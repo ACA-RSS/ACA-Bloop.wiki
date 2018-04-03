@@ -15,7 +15,7 @@
 
 The general save form for world objects is
 
-  * "Type, HP, Dead, X, Y"
+  * "Type, HP, X, Y"
 
 
 With some exceptions for objects such as Wall, which will be formatted as
@@ -27,6 +27,7 @@ With some exceptions for objects such as Wall, which will be formatted as
  * _Type_ is the keyword denoting the specific type of object
  * _HP_ is value for the object's current HP
  * _X_ and _Y_ are the values for the object's position
+
 
 Each separate data entry is placed on its own line in the file, so that each data entry will be separated by a new line character
 
