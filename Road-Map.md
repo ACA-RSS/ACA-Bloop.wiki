@@ -16,15 +16,15 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| Difficulty Levels | Required | Unassigned | Not Started |  
-| Cheat Mode | Required | Unassigned | Not Started |     
-| Multiple Levels | Optional | Unassigned | Not Started |         
+| Difficulty Levels | Required | Alex| Not Started |  
+| Cheat Mode | Required | Caroline| Not Started |     
+| Multiple Levels | Amy| Unassigned | Not Started |         
 
 ## Release Candidate (Due 4/32)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
-| Multi-Screen Mazes | Optional | Unassigned | Not Started |  
-| Level Designer | Optional | Unassigned | Not Started |  
-| Character Selection | Optional | Unassigned | Not Started |            
+| Multi-Screen Mazes | Optional | Caroline| Not Started |  
+| Level Designer | Amy| Unassigned | Not Started |  
+| Character Selection | Alex | Unassigned | Not Started |            
 
