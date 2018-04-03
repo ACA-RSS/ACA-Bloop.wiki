@@ -7,4 +7,5 @@
 | 3/28 | Met as a team and planned classes and methods for Model | 0.5 |   
 | 3/29 | Met; officially planned Game Model Specifications; delegated Game Design tasks. I edited the game design model and Road Map | 2 |        
 | 3/31 | Created UML diagram, wrote unit tests, wrote our class description for Game Model document. | 2 |        
+|4/02 | Fixed some bugs in the Model, edited the unit tests, and wrote up the Game Specification with Alex. Fixed last minute details in the Wiki before Design was due | 2 |    
 
