@@ -30,7 +30,7 @@ With some exceptions for objects such as Wall, which will be formatted as
 
 Each separate data entry is placed on its own line in the file, so that each data entry will be separated by a new line character
 
-Separate sections of the save file will be de
+Separate sections of the save file will be denoted by a --AA-- with a specific code in the dashes
 
 [Unit Tests](https://github.com/ACA-RSS/ACA-Bloop/blob/master/Model/SaveLoadTest.cs)
 
