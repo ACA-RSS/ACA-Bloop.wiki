@@ -9,6 +9,7 @@
 |3/28  | Created Sue and Wolf, improved Scotty and Bear |1' 30" |
 |3/28  | Met as a team and planned basic class structure |0' 30"|
 |3/29  | Team meeting to delegate responsibilities. I got assigned graphics and high scores as well as part of the game engine later| 2'|
+|3/31| Worked on High score class design and methods| 1'|
+|4/2| Worked on High score class design and methods| 2'|
 
-
-## Total Hours: 8.5
+## Total Hours: 11.5
