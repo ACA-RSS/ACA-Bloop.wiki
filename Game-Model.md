@@ -32,6 +32,9 @@ Abstract base class for all objects in the World.
 Variables:   
 * Image: String of the filename for the image that will represent that object in the View
 * Spot: Current Location on the grid of the game
+
+Methods:
+
 * Save(): converts the object's properties to a comma-delimited string, and returns it
 * Load(): Takes a string and parses it into the object's various properties that are not constants
 
