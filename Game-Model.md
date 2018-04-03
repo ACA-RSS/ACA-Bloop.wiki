@@ -8,6 +8,7 @@ Variables:
 * Level: an instance of World which is to be controlled
 * Player: an instance of Character for the game
 * Points: Keeps the number of points the player has earned throughout the game
+* Stars: Keeps track of the number of stars the player has collected, out of three
 
 Methods:
 * Load(): Loads the string from the save file, and processes it to construct a proper levels
