@@ -18,15 +18,13 @@
 |------|--------------------|---------------------|-----------|  
 | Difficulty Levels | Required | Unassigned | Not Started |  
 | Cheat Mode | Required | Unassigned | Not Started |     
-| Character Selection | Optional | Unassigned | Not Started |  
-| Multiple Levels | Optional | Unassigned | Not Started |       
-| Multi-Screen Mazes | Optional | Unassigned | Not Started |      
-| Level Designer | Optional | Unassigned | Not Started |            
-
+| Multiple Levels | Optional | Unassigned | Not Started |         
 
 ## Release Candidate (Due 4/32)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
-
+| Multi-Screen Mazes | Optional | Unassigned | Not Started |  
+| Level Designer | Optional | Unassigned | Not Started |  
+| Character Selection | Optional | Unassigned | Not Started |            
 
