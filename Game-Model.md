@@ -14,6 +14,7 @@ Methods:
 * Load(): Loads the string from the save file, and processes it to construct a proper levels
 * Save(): Saves the current state of the game to a file
 * Update(): Updates the Model based on user input or time progressing
+* IsGameOver(): Holds a bool value that determines if the criteria is met for the game to be over
 
 ## World
 Contains a two dimensional array of Squares and a list of WorldObjects to be manipulated by the GameController    
