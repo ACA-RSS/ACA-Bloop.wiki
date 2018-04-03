@@ -18,13 +18,13 @@
 |------|--------------------|---------------------|-----------|  
 | Difficulty Levels | Required | Alex| Not Started |  
 | Cheat Mode | Required | Caroline| Not Started |     
-| Multiple Levels | Amy| Unassigned | Not Started |         
+| Multiple Levels | Optional| Amy| Not Started |         
 
 ## Release Candidate (Due 4/32)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
 | Multi-Screen Mazes | Optional | Caroline| Not Started |  
-| Level Designer | Amy| Unassigned | Not Started |  
-| Character Selection | Alex | Unassigned | Not Started |            
+| Level Designer | Optional | Amy| Not Started |  
+| Character Selection | Optional | Alex| Not Started |            
 
