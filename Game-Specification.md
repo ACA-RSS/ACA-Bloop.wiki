@@ -55,7 +55,7 @@ The game contains five total levels with a boss fight at the end of the fifth le
 The various enemies in the game will attack based on timers. The player will attack by entering a certain range and facing the enemy. At this point the enemy's timer will begin, and the player will have a certain amount of time to attack before the enemy's timer makes the enemy attack
 
 
-For movement, the bears in the world will not be allowed to move from the location they are placed. Wolves will chase the player, but only if the player comes in eyesight of the wolf (which would be coming on the same Y-Axis as the wolf without a wall in between them).
+For movement, the bears in the world will not be allowed to move from the location they are placed. Wolves will chase the player, but only if the player comes in eyesight of the wolf (which would be coming on the same Y-Axis as the wolf without a wall in between them). Squirrels are hidden in world objects such as stumps. As soon as the world object they are hiding in is destroyed, the squirrels will charge furiously and ferociously after the player.
 
 ### 
 
