@@ -5,12 +5,8 @@
 
 ## The save file for the game contains:
 1. keyword to make sure it is the correct file (Twisted Treeline)
-2. --HS--
-3. high scores
-4. --PS--
-5. the player's stats
-6. --WO--
-7. the objects in the world
+2. --WO--
+3. the objects in the world
 
 
 The general save form for world objects is
