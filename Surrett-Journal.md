@@ -16,4 +16,4 @@
 |4/8| Squirrel and star graphics |1'|
 
 
-## Total Hours: 12
+## Total Hours: 16
