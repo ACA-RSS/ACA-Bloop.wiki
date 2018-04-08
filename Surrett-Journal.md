@@ -11,5 +11,9 @@
 |3/29  | Team meeting to delegate responsibilities. I got assigned graphics and high scores as well as part of the game engine later| 2'|
 |3/31| Worked on High score class design and methods| 1'|
 |4/2| High scores and git issues | 2' 30"|
+|4/5| High scores reformatting| 1'|
+|4/7| High score debugging, level 1 map design |2'|
+|4/8| Squirrel and star graphics |1'|
+
 
 ## Total Hours: 12
