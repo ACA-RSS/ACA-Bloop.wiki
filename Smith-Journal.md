@@ -10,3 +10,5 @@
 |4/02 | Fixed some bugs in the Model, edited the unit tests, and wrote up the Game Specification with Alex. Fixed last minute details in the Wiki before Design was due | 2 |    
 |4/04 | Worked on Game Play coding and key press responses | 1 |   
 |4/07 | Constructed first level Model, edited methods in Wolf and Wall | 2 |   
+|4/08 | Constructed View and the Button event handlers for the main Game Screen | 2 | 
+|4/09 | Debugged methods, tests, and view | 1 | 
