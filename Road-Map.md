@@ -4,21 +4,21 @@
 |------|--------------------|---------------------|-----------|  
 | Title Screen | Required | Alex | Completed |   
 | Turn by Turn Play | Required | Unassigned | Completed |      
-| Sound Effects | Required | Amy | Not Started |          
 | About Screen | Required | Caroline | Completed |        
 | Help Screen | Required | Alex | Completed |      
 | High Score Screen | Required | Amy | In Progress |     
 | Save/Load | Required | Alex| Completed |       
-| Live Action Play | Optional | Caroline | In Progress |   
-| Cheat Mode | Required | Caroline| Completed |   
+| Live Action Play | Optional | Caroline | Completed |   
+| Cheat Mode | Required | Caroline| Completed | 
+| Difficulty Levels | Required | Caroline| Completed |   
 
 
 ## Beta (Due 4/16)
 
 | Feature | Type | Assigned | Status |   
-|------|--------------------|---------------------|-----------|  
-| Difficulty Levels | Required | Alex| Not Started |      
-| Multiple Levels | Optional| Amy| Not Started |         
+|------|--------------------|---------------------|-----------|       
+| Multiple Levels | Optional| All | Not Started |  
+| Sound Effects | Required | Amy | Not Started |            
 
 ## Release Candidate (Due 4/32)
 
