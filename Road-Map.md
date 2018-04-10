@@ -2,14 +2,14 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| Title Screen | Required | Caroline | Not Started |   
-| Turn by Turn Play | Required | Unassigned | Not Started |      
+| Title Screen | Required | Alex | In Progress |   
+| Turn by Turn Play | Required | Unassigned | Completed |      
 | Sound Effects | Required | Amy | Not Started |          
-| About Screen | Required | Caroline | Not Started |        
-| Help Screen | Required | Alex | Not Started |      
-| High Score Screen | Required | Amy | Not Started |     
-| Save/Load | Required | Alex| Not Started |       
-| Live Action Play | Optional | All | Not Started |     
+| About Screen | Required | Caroline | In Progress |        
+| Help Screen | Required | Alex | In Progress |      
+| High Score Screen | Required | Amy | In Progress |     
+| Save/Load | Required | Alex| In Progress |       
+| Live Action Play | Optional | Caroline | In Progress |     
 
 
 ## Beta (Due 4/16)
