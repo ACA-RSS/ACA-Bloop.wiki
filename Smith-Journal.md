@@ -12,3 +12,4 @@
 |4/07 | Constructed first level Model, edited methods in Wolf and Wall | 2 |   
 |4/08 | Constructed View and the Button event handlers for the main Game Screen | 2 | 
 |4/09 | Debugged methods, tests, and view | 1 | 
+|4/10 | Debugged screens and game play and prepared to submit alpha | 3 | 
