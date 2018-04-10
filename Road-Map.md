@@ -8,7 +8,7 @@
 | About Screen | Required | Caroline | In Progress |        
 | Help Screen | Required | Alex | In Progress |      
 | High Score Screen | Required | Amy | In Progress |     
-| Save/Load | Required | Alex| In Progress |       
+| Save/Load | Required | Alex| Completed |       
 | Live Action Play | Optional | Caroline | In Progress |   
 | Cheat Mode | Required | Caroline| Completed |   
 
