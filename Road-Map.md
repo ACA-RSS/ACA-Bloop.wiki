@@ -9,15 +9,15 @@
 | Help Screen | Required | Alex | In Progress |      
 | High Score Screen | Required | Amy | In Progress |     
 | Save/Load | Required | Alex| In Progress |       
-| Live Action Play | Optional | Caroline | In Progress |     
+| Live Action Play | Optional | Caroline | In Progress |   
+| Cheat Mode | Required | Caroline| Completed |   
 
 
 ## Beta (Due 4/16)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| Difficulty Levels | Required | Alex| Not Started |  
-| Cheat Mode | Required | Caroline| Not Started |     
+| Difficulty Levels | Required | Alex| Not Started |      
 | Multiple Levels | Optional| Amy| Not Started |         
 
 ## Release Candidate (Due 4/32)
