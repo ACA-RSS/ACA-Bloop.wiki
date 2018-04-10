@@ -27,6 +27,10 @@ There seems to be only one way to prove that you are right: Collect all the glow
 
 With this goal set, you face the entrance to the forest with only a large stick, determination, and hopefully your wits about you. But the woods might just hold a bit more adventure than you were hoping for. 
 
+### Mockup
+
+
+
 ### Game Play   
 
 ### Game Controls
