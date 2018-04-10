@@ -29,6 +29,7 @@ With this goal set, you face the entrance to the forest with only a large stick,
 
 ### Mockup
 
+![](http://i67.tinypic.com/2a9dwz6.jpg)
 
 
 ### Game Play   
