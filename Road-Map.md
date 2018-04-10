@@ -2,11 +2,11 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| Title Screen | Required | Alex | In Progress |   
+| Title Screen | Required | Alex | Completed |   
 | Turn by Turn Play | Required | Unassigned | Completed |      
 | Sound Effects | Required | Amy | Not Started |          
-| About Screen | Required | Caroline | In Progress |        
-| Help Screen | Required | Alex | In Progress |      
+| About Screen | Required | Caroline | Completed |        
+| Help Screen | Required | Alex | Completed |      
 | High Score Screen | Required | Amy | In Progress |     
 | Save/Load | Required | Alex| Completed |       
 | Live Action Play | Optional | Caroline | In Progress |   
