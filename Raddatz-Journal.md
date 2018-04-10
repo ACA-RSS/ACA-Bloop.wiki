@@ -8,8 +8,10 @@
 | 3/29 | Nailed down all the basics for our design phase and assigned each person their own specific part of the design (I am on Serialization)  | 1 |    
 | 3/31 |Worked through some design related problems with Caroline, and began researching for serialization  | 1.5 |
 | 4/1 |Designed a base Save/Load for the objects, and made sure each object had some sort of save and load method implemented. Worked on overall saving schematic and design, as well as unit tests  | 2 |
-| 4/2 | Finished serialization, met with group to work on final details, and reviewed other's codes. Also finished game specs  | 2.5 |
-
+| 4/2 | Finished serialization model, met with group to work on final details, and reviewed other's codes. Also finished game specs  | 2.5 |
+| 4/6 | Implemented interface for serialization, and continued work on design.  | 1 |
+| 4/8 | Wrote all serialization methods for each individual object  | 1.5 |
+| 4/9 | Wrote save/load methods in the game controller  | 1.5 |
 
 ***
 Total Time: 10 Hrs
