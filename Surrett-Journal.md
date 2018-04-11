@@ -14,6 +14,8 @@
 |4/5| High scores reformatting| 1'|
 |4/7| High score debugging, level 1 map design |2'|
 |4/8| Squirrel and star graphics |1'|
+|4/9| StreamWriter issues| 2'|
+|4/10| Highscore Prompt and Highscore screens|'3|
 
 
-## Total Hours: 16
+## Total Hours: 21
