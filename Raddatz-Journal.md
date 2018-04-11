@@ -14,4 +14,4 @@
 | 4/9 | Wrote save/load methods in the game controller  | 1.5 |
 | 4/10 | Completed save/load and insured they worked properly. Worked with Caroline on windows and object model  | 6 |
 ***
-Total Time: 10 Hrs
+Total Time: 20 Hrs
