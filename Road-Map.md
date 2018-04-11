@@ -2,13 +2,11 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|  
-| Title Screen | Required | Alex & Caroline| Completed |   
-| Turn by Turn Play | Required | Unassigned | Completed |      
+| Title Screen | Required | Alex & Caroline| Completed |       
 | About Screen | Required | Caroline | Completed |        
 | Help Screen | Required | Alex | Completed |      
 | High Score Screen | Required | Amy | Completed |     
-| Save/Load | Required | Alex| Completed |       
-| Live Action Play | Optional | Caroline & Alex | Completed |   
+| Save/Load | Required | Alex| Completed |         
 | Cheat Mode | Required | Caroline| Completed | 
 | Difficulty Levels | Required | Caroline| Completed |   
 
@@ -17,6 +15,8 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
+| Turn by Turn Play | Required | Unassigned | In Progress | 
+| Live Action Play | Optional | Caroline & Alex | In Progress | 
 | Multiple Levels | Optional| All | Not Started |  
 | Sound Effects | Required | Amy | Not Started |            
 
