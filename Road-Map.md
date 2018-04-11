@@ -6,7 +6,7 @@
 | Turn by Turn Play | Required | Unassigned | Completed |      
 | About Screen | Required | Caroline | Completed |        
 | Help Screen | Required | Alex | Completed |      
-| High Score Screen | Required | Amy | In Progress |     
+| High Score Screen | Required | Amy | Completed |     
 | Save/Load | Required | Alex| Completed |       
 | Live Action Play | Optional | Caroline & Alex | Completed |   
 | Cheat Mode | Required | Caroline| Completed | 
