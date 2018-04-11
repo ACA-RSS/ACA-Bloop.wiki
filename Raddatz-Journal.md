@@ -12,6 +12,6 @@
 | 4/6 | Implemented interface for serialization, and continued work on design.  | 1 |
 | 4/8 | Wrote all serialization methods for each individual object  | 1.5 |
 | 4/9 | Wrote save/load methods in the game controller  | 1.5 |
-| 4/10 | Completed save/load and insured they worked properly. Worked with Caroline on windows and object model  | 6 |
+| 4/10 | Completed save/load and insured they worked properly. Worked with Caroline on windows and object model. Hlp  | 6 |
 ***
 Total Time: 20 Hrs
