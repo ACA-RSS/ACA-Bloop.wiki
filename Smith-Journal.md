@@ -13,3 +13,5 @@
 |4/08 | Constructed View and the Button event handlers for the main Game Screen | 2 | 
 |4/09 | Debugged methods, tests, and view | 1 | 
 |4/10 | Debugged screens and game play and prepared to submit alpha | 3 | 
+|4/12 | Fixed error in character attack logic | 1 | 
+|4/15 | Designed and coded levels 2-3 and updated graphics based on direction | - | 
