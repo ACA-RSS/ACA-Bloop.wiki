@@ -15,8 +15,8 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
-| Turn by Turn Play | Required | Unassigned | In Progress | 
-| Live Action Play | Optional | Caroline & Alex | In Progress | 
+| Turn by Turn Play | Required | Unassigned | Complete | 
+| Live Action Play | Optional | Caroline & Alex | Complete | 
 | Multiple Levels | Optional| All | Not Started |  
 | Sound Effects | Required | Amy | Debug stage |            
 
