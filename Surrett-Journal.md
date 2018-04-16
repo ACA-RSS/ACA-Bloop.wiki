@@ -16,7 +16,8 @@
 |4/8| Squirrel and star graphics |1'|
 |4/9| StreamWriter issues| 2'|
 |4/10| Highscore Prompt and Highscore screens|'3|
-|4/15|fixed high score bug that Alex found, added more graphics and coded them, researched and downloaded sounds, started sound code.|4'|
+|4/15|fixed high score bug that Alex found, added more graphics and coded them, researched and downloaded sounds, started sound code, worked with Caroline.|4'30”|
+|4/16| Worked on VM inoperability issue |1’30”|
 
 
-## Total Hours: 25
+## Total Hours: 27
