@@ -18,7 +18,7 @@
 | Turn by Turn Play | Required | Unassigned | In Progress | 
 | Live Action Play | Optional | Caroline & Alex | In Progress | 
 | Multiple Levels | Optional| All | Not Started |  
-| Sound Effects | Required | Amy | Not Started |            
+| Sound Effects | Required | Amy | Debug stage |            
 
 ## Release Candidate (Due 4/32)
 
