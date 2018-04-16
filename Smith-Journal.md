@@ -15,3 +15,4 @@
 |4/10 | Debugged screens and game play and prepared to submit alpha | 3 | 
 |4/12 | Fixed error in character attack logic | 1 | 
 |4/15 | Updated graphics based on direction; fixed several errors in character and animal movement | 3 | 
+|4/16 | Prepared for Beta and helped Alex and Amy debug sound | 1 | 
