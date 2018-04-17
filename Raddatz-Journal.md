@@ -12,6 +12,9 @@
 | 4/6 | Implemented interface for serialization, and continued work on design.  | 1 |
 | 4/8 | Wrote all serialization methods for each individual object  | 1.5 |
 | 4/9 | Wrote save/load methods in the game controller  | 1.5 |
-| 4/10 | Completed save/load and insured they worked properly. Worked with Caroline on windows and object model. Hlp  | 7 |
+| 4/10 | Completed save/load. Worked with Caroline on windows and object model.   | 7 |
+| 4/14 | Expanded save and load functionality  | 1 |
+| 4/15 | Bug fixes in the code such as the animals attacking, and the game crashing when the player was supposed to die   | 2.5 |
+| 4/16 | Worked on researching and implementing sound capabilities so that the sound files were not in a relative location  | 2.5 |
 ***
-Total Time: 21 Hrs
+Total Time: 27 Hrs
