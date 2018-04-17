@@ -17,14 +17,14 @@
 |------|--------------------|---------------------|-----------|       
 | Turn by Turn Play | Required | Unassigned | Complete | 
 | Live Action Play | Optional | Caroline & Alex | Complete | 
-| Multiple Levels | Optional| All | Not Started |  
-| Sound Effects | Required | Amy | Debug stage |            
+| Sound Effects | Required | Amy and Alex | Completed |            
 
 ## Release Candidate (Due 4/32)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
-| Multi-Screen Mazes | Optional | Caroline| Not Started |  
+| Multiple Levels | Optional| All | In Progress | 
+| Multi-Screen Mazes | Optional | Caroline| Not Started | 
 | Level Designer | Optional | Amy| Not Started |  
 | Character Selection | Optional | Alex| Not Started |            
 
