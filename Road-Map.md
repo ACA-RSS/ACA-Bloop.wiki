@@ -19,7 +19,7 @@
 | Live Action Play | Optional | Caroline & Alex | Complete | 
 | Sound Effects | Required | Amy and Alex | Completed |            
 
-## Release Candidate (Due 4/32)
+## Release Candidate (Due 4/23)
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
