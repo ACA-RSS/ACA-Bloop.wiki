@@ -16,3 +16,6 @@
 |4/12 | Fixed error in character attack logic | 2 | 
 |4/15 | Updated graphics based on direction; fixed several errors in character and animal movement | 4 | 
 |4/16 | Prepared for Beta and helped Alex and Amy debug sound | 2 | 
+|4/18 | Coded level two and fixed level change logic| 3 | 
+|4/19 | Edited game screen, implemented Character selection | 3 | 
+
