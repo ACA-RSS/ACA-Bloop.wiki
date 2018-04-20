@@ -23,8 +23,8 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
-| Multiple Levels | Optional| All | In Progress | 
+| Multiple Levels | Optional| All | Complete | 
 | Multi-Screen Mazes | Optional | Caroline| Not Started | 
 | Level Designer | Optional | Amy| Not Started |  
-| Character Selection | Optional | Alex| Not Started |            
+| Character Selection | Optional | Caroline & Alex| Completed |            
 
