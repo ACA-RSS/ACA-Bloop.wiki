@@ -24,7 +24,9 @@
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
 | Multiple Levels | Optional| All | Complete | 
-| Multi-Screen Mazes | Optional | Caroline| Not Started | 
-| Level Designer | Optional | Amy| Not Started |  
-| Character Selection | Optional | Caroline & Alex| Completed |            
+| Multi-Screen Mazes | Optional | Alex| In Progress | 
+| Level Designer | Optional | Amy| In Progress |  
+| Character Selection | Optional | Caroline & Alex| Completed |   
+| End of Game Animation | Optional | Caroline | In Progress |   
+         
 
