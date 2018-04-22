@@ -19,4 +19,5 @@
 |4/18 | Coded level two and fixed level change logic| 3 | 
 |4/19 | Edited game screen, implemented Character selection, redesigned main screen, fixed pause effect, and coded end game logic | 6 | 
 |4/20 | Worked on difficulty and sound | 0.5 | 
+|4/22 | End Game animation | 2 | 
 
