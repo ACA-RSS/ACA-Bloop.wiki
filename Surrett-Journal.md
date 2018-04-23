@@ -18,6 +18,12 @@
 |4/10| Highscore Prompt and Highscore screens|'3|
 |4/15|fixed high score bug that Alex found, added more graphics and coded them, researched and downloaded sounds, started sound code, worked with Caroline.|4'30”|
 |4/16| Worked on VM inoperability issue |1’30”|
+|4/17|Boost class and workaround added to main window|2' 30"|
+|4/18| Coded level two and improved wall-builder code|3'|
+|4/19|stick and tree graphics, debugging and testing|2' 30"| 
+|4/21|Level designer and lots of left-facing graphics|4' 30"|
+|4/22|Level Designer and high scores|1'|
+|4/23|||
 
 
-## Total Hours: 27
+## Total Hours: 40.5
