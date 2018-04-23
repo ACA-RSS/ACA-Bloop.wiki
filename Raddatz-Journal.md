@@ -16,5 +16,11 @@
 | 4/14 | Expanded save and load functionality  | 1 |
 | 4/15 | Bug fixes in the code such as the animals attacking, and the game crashing when the player was supposed to die   | 2.5 |
 | 4/16 | Worked on researching and implementing sound capabilities so that the sound files were not in a relative location  | 2.5 |
+| 4/17 | Worked on level design and adding certain world objects  | 1 |
+| 4/18 | Continued level design | 1.5 |
+| 4/19 | Enabled the world to save multi level worlds, fixed a couple bugs preventing character selection from working, and various other bug fixes for object design. Additionally, modified the save/load to handle character select. Fixed problem where game crashed if the user was looking of the edge and tried to attack | 3.5 |
+| 4/21 | Worked on game design bug fixes that were stopping the players to be able to proceed to the next level, and worked to solve a weird compile error  | 2.5 |
+| 4/22 | Worked on being able to save an object inside another object, and reviewing problems in other's code,  | 2.5 |
+| 4/17 | Redid a level design because it was not initially designed as a maze, and other polishing for the RC  | 3 |
 ***
-Total Time: 27 Hrs
+Total Time: 41 Hrs
