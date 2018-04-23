@@ -20,7 +20,7 @@
 |4/19 | Edited game screen, implemented Character selection, redesigned main screen, fixed pause effect, and coded end game logic | 6 | 
 |4/20 | Worked on difficulty and sound | 0.5 | 
 |4/22 | End Game animation attempt ad editing level 3 | 2 | 
-|4/23 | Debugging, finishing third level, and preparing for RC | - | 
+|4/23 | Debugging, finished third level with Alex, and preparing for RC | - | 
 
 
 
