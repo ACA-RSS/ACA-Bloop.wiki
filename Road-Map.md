@@ -23,7 +23,7 @@
 
 | Feature | Type | Assigned | Status |   
 |------|--------------------|---------------------|-----------|       
-| Multiple Levels | Optional| All | Complete | 
+| Multiple Levels | Optional| All | Completed | 
 | Multi-Screen Mazes | Optional | Alex & Caroline | Completed | 
 | Character Selection | Optional | Caroline & Alex| Completed |  
          
