@@ -14,7 +14,7 @@ The game (named Twisted Treeline) is made for a more social/casual style of play
 
 ### Characters
 
-1. Jackie 
+1. Scotty/Sue 
 2. Wolves
 3. Bears
 4. Squirrels
