@@ -23,7 +23,7 @@
 |4/19|stick and tree graphics, debugging and testing|2' 30"| 
 |4/21|Level designer and lots of left-facing graphics|4' 30"|
 |4/22|Level Designer and high scores|1'|
-|4/23|||
+|4/23|Highscores and debugging|4'|
 
 
-## Total Hours: 40.5
+## Total Hours: 45.5
