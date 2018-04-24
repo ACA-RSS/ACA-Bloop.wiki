@@ -1,1 +1,1 @@
-How to play and win
+Use the WASD keys to navigate the map. To use your weapon, a stick, press the space bar. Wield this weapon to defend yourself from wildlife, break open stumps, hit stars to add them to your collection. Once you have collected all three stars for the level, return to your starting point to finish or progress to the next level.
