@@ -5,7 +5,7 @@
 ***   
 This game design document describes the details for a windows based 2D maze game that combines both action and adventure into a simple maze running design.
 
-The game (Twisted Treeline) is made for a more social/casual style of play. Its simple mechanics and straightforward objectives provide a lot of simple fun.
+The game (Twisted Treeline) is made for a more social/casual style of play. Its simple mechanics, 8-bit style graphics, and straightforward objectives provide a lot of simple fun.
 
 
 ## Game details   
