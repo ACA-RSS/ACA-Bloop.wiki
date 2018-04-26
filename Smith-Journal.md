@@ -24,5 +24,6 @@
 |4/24 | Commented on all Model and View Classes | 1 | 
 |4/25 | Fixed any final bug, made small edits to the third level, made animals easier, and prepared for submit Final Release | 2 | 
 
+## TOTAL HOURS: 
 
 
