@@ -22,6 +22,7 @@
 |4/22 | End Game animation attempt ad editing level 3 | 2 | 
 |4/23 | Debugging, finished third level with Alex, and prepared for RC | 2 | 
 |4/24 | Commented on all Model and View Classes | 1 | 
+|4/25 | Fixed any final bug, made small edits to the third level, made animals easier, and prepared for submit Final Release | 2 | 
 
 
 
