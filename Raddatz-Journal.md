@@ -21,6 +21,8 @@
 | 4/19 | Enabled the world to save multi level worlds, fixed a couple bugs preventing character selection from working, and various other bug fixes for object design. Additionally, modified the save/load to handle character select. Fixed problem where game crashed if the user was looking of the edge and tried to attack | 3.5 |
 | 4/21 | Worked on game design bug fixes that were stopping the players to be able to proceed to the next level, and worked to solve a weird compile error  | 2.5 |
 | 4/22 | Worked on being able to save an object inside another object, and reviewing problems in other's code,  | 2.5 |
-| 4/17 | Redid a level design because it was not initially designed as a maze, and other polishing for the RC  | 3 |
+| 4/23 | Redid a level design because it was not initially designed as a maze, and other polishing for the RC  | 3 |
+| 4/24 | Commented the code i was responsible for, and added headers  | 1.5 |
+| 4/25 | Worked on a problem with save/load crashing the game, and random stuff to prepare the final release  | 2.5 |
 ***
-Total Time: 41 Hrs
+Total Time: 45 Hrs
