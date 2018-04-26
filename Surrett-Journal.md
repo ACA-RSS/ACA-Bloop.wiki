@@ -24,6 +24,9 @@
 |4/21|Level designer and lots of left-facing graphics|4' 30"|
 |4/22|Level Designer and high scores|1'|
 |4/23|Highscores and debugging|4'|
+|4/24|Lots of comments|1'|
+|4/25|new Spaceship design, release video, and final details |3'|
 
 
-## Total Hours: 45.5
+
+## Total Hours: 49.5
