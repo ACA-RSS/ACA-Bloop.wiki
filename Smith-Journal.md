@@ -19,7 +19,7 @@
 |4/18 | Coded level two and fixed level change logic| 3 | 
 |4/19 | Edited game screen, implemented Character selection, redesigned main screen, fixed pause effect, and coded end game logic | 6 | 
 |4/20 | Worked on difficulty and sound | 0.5 | 
-|4/22 | End Game animation attempt ad editing level 3 | 2 | 
+|4/22 | End Game animation attempt and editing level 3 | 2 | 
 |4/23 | Debugging, finished third level with Alex, and prepared for RC | 3 | 
 |4/24 | Commented on all Model and View Classes | 1 | 
 |4/25 | Fixed any final bugs, made small edits to the third level, made animals easier, and prepared for submit Final Release | 2 | 
