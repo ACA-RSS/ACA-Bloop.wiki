@@ -5,7 +5,7 @@
 ***   
 This game design document describes the details for a windows based 2D maze game that combines both action and adventure into a simple maze running design.
 
-The game (named Twisted Treeline) is made for a more social/casual style of play. Its simple mechanics and straightforward objectives provide a lot if simple fun.
+The game (Twisted Treeline) is made for a more social/casual style of play. Its simple mechanics and straightforward objectives provide a lot of simple fun.
 
 
 ## Game details   
@@ -36,26 +36,25 @@ With this goal set, you face the entrance to the forest with only a large stick,
 
 ### Game Controls
 
-The game will utilize the WASD keys for movement. They will move the character up, left, down, and right, respectively. The space bar will be used both for combat with enemies, and to interact with collectibles in the map.
+The game will utilize the WASD keys for movement. They will move the character up, left, down, and right, respectively. The space bar will be used both for combat with enemies and to interact with collectibles in the map.
 
 ### Point System 
 
-Points are awarded based on success in combat, star collection, and completing levels, and vary by the difficulty level chosen. For the easy level, points given for defeating wildlife are a baseline value and vary by animal, with bears being worth 15 points, wolves 10, and squirrels 5. Each star found is worth 100 points, and each level fully completed is 500. For other difficulty levels, these values are multiplied by increments of one half; for the 'medium' level, each of these is worth 1.5 times more, and the 'hard' settings is worth twice the baseline. Cheat mode removes all points earned for defeating wildlife and halves the points for collecting stars and finishing levels.
+Points are awarded based on success in combat, star collection, and completing levels, and vary by the difficulty level chosen and the current level. For the easy level, points given for defeating wildlife are a baseline value and vary by animal, with bears being worth 50 points, wolves 15, and squirrels 5. Each star found is worth 100 points, and each level fully completed is 500. For other difficulty levels, these values are multiplied by increments of one half; for the 'medium' level, each of these is worth 1.5 times more, and the 'hard' settings is worth twice the baseline. Cheat mode removes all points earned for defeating wildlife.
 
 ### Difficulty levels
 
-There will be 4 difficulty levels: cheat mode, easy, medium, and hard. Harder levels will give the enemy creatures better stats to make them harder to kill, but will also make them worth more points.
+There are 4 difficulty levels: Cheat Mode, Hard, More Hardlier, and Downright Impossible. Harder levels will give the enemy creatures better stats to make them harder to kill, but will also make them worth more points.
 
 ### Cheat Mode
 
-For cheat mode, the enemies' attacks will be turned off. They will still maintain their movement capabilities, but they will not be able to damage the user. If cheat mode is turned on, the number of points each object is worth will be drastically reduced, for high scoring's sake.
+For cheat mode, the enemies' attacks will be turned off and their hitpoints are set to 0. They will still maintain their movement capabilities, but they will not be able to damage the user. If cheat mode is turned on, the number of points each object is worth will be drastically reduced, for high scoring's sake.
   
 ### Levels   
 
-The game contains five total levels with a boss fight at the end of the fifth level in the form of a large pack of bears. Each level contains a new maze which increases in difficulty with each increase in level, with more animals in the way of the stars, more dead ends, and more complex mazes. New wildlife and terrain obstacles are introduced on some levels, and the number and difficulty of animals increases with each level. Wolves, which track the player, are introduced on Level 2. Stumps containing new objects and squirrels are introduced on Level 3. The objective of each level is to collect all three stars and return to your starting point.
+The game contains three total levels with a boss fight at the end of the third level in the form of a large pack of bears. Each level contains a new maze which increases in difficulty and size with each increase in level, with more animals in the way of the stars, more dead ends, and more complex mazes. The number and difficulty of animals increases with each level. The objective of each level is to collect all three stars and return to your starting point.
 
 ### Computer AI
-
 
 The various enemies in the game will attack based on timers. The player will attack by entering a certain range and facing the enemy. At this point the enemy's timer will begin, and the player will have a certain amount of time to attack before the enemy's timer makes the enemy attack
 
